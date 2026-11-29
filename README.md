@@ -1,7 +1,5 @@
-# Medirozahospital_week4_target
 # Mediroza General Hospital — Penetration Testing Report
 
-![Hospital ](medirozahospital.PNG)
 
 **Project:** Networkwalks Week 4  
 **Batch:** B083  
@@ -9,6 +7,8 @@
 **Target:** Mediroza General Hospital  
 **Duration:** 5 Days
 **Permission :** Granted
+
+
 ![Hospital ](medirozahospital.PNG)
 ---
 
@@ -57,7 +57,7 @@ File details:
 ![staff detail ](labpdf1.png)
 
 
-**File 2 **
+File 2 
 [📥 Click Here to View PDF](patient_report_2.pdf)
 
 
@@ -149,7 +149,7 @@ Exact salary figures were not established from the available screenshot and are 
 
 **Security Impact:** Exposure of employee records can create confidentiality and privacy risks.
 
-![staff detail ](staff-detal.png)
+![staff detail ](staff_detail.png)
 
 ## 6. Security Recommendations
 
