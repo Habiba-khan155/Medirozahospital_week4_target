@@ -2,7 +2,7 @@
 
 
 **Project:** Networkwalks Week 4  
-**Batch:** B083  
+**Batch:** B084
 **Assessment Type:** Black-Box Penetration Testing  
 **Target:** Mediroza General Hospital  
 **Duration:** 5 Days
